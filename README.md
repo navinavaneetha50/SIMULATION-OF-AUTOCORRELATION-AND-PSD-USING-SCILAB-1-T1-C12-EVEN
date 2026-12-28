@@ -41,6 +41,14 @@ Verify the generated waveform using Tabulation and Model Waveform
 
 PROGRAM:
 
+<img width="1530" height="1530" alt="image" src="https://github.com/user-attachments/assets/15693a3c-6cd5-44b3-9d2a-aaf9f32b59e4" />
+
+<img width="1530" height="1530" alt="image" src="https://github.com/user-attachments/assets/7d9b900d-345b-4993-b058-5034920a1d1f" />
+
+
 OUTPUT:
+<img width="1530" height="1530" alt="image" src="https://github.com/user-attachments/assets/f87ae897-62df-4005-871d-3561b0ee016a" />
 
 RESULT:
+<img width="387" height="96" alt="image" src="https://github.com/user-attachments/assets/eaae5d5d-660a-4a81-9bcf-faac99b3654f" />
+
